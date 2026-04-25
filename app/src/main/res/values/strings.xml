@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">BookBuddy</string>
+    <string name="welcome_message">Welcome back to your shelf</string>
+    <string name="tagline">Your personal AI reading companion</string>
+
+    <string name="login">Sign In</string>
+    <string name="register">Create Account</string>
+    <string name="email_hint">Email Address</string>
+    <string name="password_hint">Password</string>
+
+    <string name="error_empty_fields">Please fill all fields</string>
+    <string name="success_auth">Welcome to the family!</string>
+</resources>

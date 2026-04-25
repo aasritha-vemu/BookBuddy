@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="burgundy_primary">#A6314D</color>
+    <color name="burgundy_dark">#3D000F</color>
+    <color name="burgundy_light">#D65B77</color>
+
+    <color name="app_bg">#18181A</color>
+    <color name="surface_card">#242426</color>
+    <color name="surface_stroke">#3A3A3C</color>
+    <color name="text_primary">#EAEAEA</color>
+    <color name="text_secondary">#A1A1A1</color>
+    <color name="text_inverse">#FFFFFF</color>
+    <color name="accent_gold">#F1C40F</color>
+    <color name="colorError">#CF6679</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>
